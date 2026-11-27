@@ -28,21 +28,39 @@ function disable_fields(frm){
 		}
 	}
 
-function set_default_field_value(frm){
-//set default field base on fiscal year
-	if ( frm.doc.fiscal_year && frm.doc.docstatus !== 1){
-		frm.set_value("q1_start_date",frm.doc.fiscal_year);
-		frm.set_value("q1_end_date",new Date(frm.doc.fiscal_year, 3, 0));
+// function set_default_field_value(frm){
+// //set default field base on fiscal year
+// 	if ( frm.doc.fiscal_year && frm.doc.docstatus !== 1){
+// 		frm.set_value("q1_start_date", `${frm.doc.fiscal_year}-01-01`);
+// 		frm.set_value("q1_end_date",new Date(frm.doc.fiscal_year, 3, 0));
 
-		frm.set_value("q2_start_date",frappe.datetime.add_months(frm.doc.fiscal_year,3));
-		frm.set_value("q2_end_date",new Date(frm.doc.fiscal_year, 6, 0));
+// 		frm.set_value("q2_start_date",frappe.datetime.add_months(frm.doc.fiscal_year,3));
+// 		frm.set_value("q2_end_date",new Date(frm.doc.fiscal_year, 6, 0));
 		
-		frm.set_value("q3_start_date",frappe.datetime.add_months(frm.doc.fiscal_year,6));
-		frm.set_value("q3_end_date",new Date(frm.doc.fiscal_year, 9, 0));		
+// 		frm.set_value("q3_start_date",frappe.datetime.add_months(frm.doc.fiscal_year,6));
+// 		frm.set_value("q3_end_date",new Date(frm.doc.fiscal_year, 9, 0));		
 		
-		frm.set_value("q4_start_date",frappe.datetime.add_months(frm.doc.fiscal_year,9));
-		frm.set_value("q4_end_date",new Date(frm.doc.fiscal_year, 12, 0));
-	}
+// 		frm.set_value("q4_start_date",frappe.datetime.add_months(frm.doc.fiscal_year,9));
+// 		frm.set_value("q4_end_date",new Date(frm.doc.fiscal_year, 12, 0));
+// 	}
+// }
+function set_default_field_value(frm) {
+    const year = frm.doc.fiscal_year;
+
+    if (!year || frm.doc.docstatus !== 0) {
+        return;
+    }
+
+    return frm.set_value({
+        q1_start_date: `${year}-01-01`,
+        q1_end_date: `${year}-03-31`,
+        q2_start_date: `${year}-04-01`,
+        q2_end_date: `${year}-06-30`,
+        q3_start_date: `${year}-07-01`,
+        q3_end_date: `${year}-09-30`,
+        q4_start_date: `${year}-10-01`,
+        q4_end_date: `${year}-12-31`,
+    });
 }
 
 // function open_extension(frm){

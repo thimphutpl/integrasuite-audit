@@ -1,0 +1,21 @@
+{
+ "action": "Create Entry",
+ "action_label": "Create Audit Plan",
+ "creation": "2026-10-29 19:16:34.693184",
+ "description": "Create an annual audit plan to organize and schedule audit activities.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-10-29 19:44:54.313210",
+ "modified_by": "Administrator",
+ "name": "Create Annual Audit Plan",
+ "owner": "Administrator",
+ "reference_document": "Annual Audit Plan",
+ "show_form_tour": 0,
+ "show_full_form": 0,
+ "title": "Plan your first audit",
+ "validate_action": 1
+}

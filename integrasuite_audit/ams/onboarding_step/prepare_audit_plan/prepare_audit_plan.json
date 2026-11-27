@@ -1,0 +1,21 @@
+{
+ "action": "Create Entry",
+ "action_label": "Prepare Audit Plan",
+ "creation": "2026-10-29 19:20:55.742413",
+ "description": "Define the audit scope, objectives and activities before execution.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-10-29 19:44:54.351818",
+ "modified_by": "Administrator",
+ "name": "Prepare Audit Plan",
+ "owner": "Administrator",
+ "reference_document": "Prepare Audit Plan",
+ "show_form_tour": 0,
+ "show_full_form": 1,
+ "title": "Prepare your audit",
+ "validate_action": 1
+}

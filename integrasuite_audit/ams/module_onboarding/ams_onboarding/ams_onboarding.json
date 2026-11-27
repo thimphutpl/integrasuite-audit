@@ -1,0 +1,47 @@
+{
+ "allow_roles": [
+  {
+   "role": "Auditor"
+  },
+  {
+   "role": "Audit Approver"
+  }
+ ],
+ "creation": "2026-10-29 19:34:23.985376",
+ "docstatus": 0,
+ "doctype": "Module Onboarding",
+ "idx": 0,
+ "is_complete": 0,
+ "modified": "2026-10-29 19:44:54.364605",
+ "modified_by": "Administrator",
+ "module": "AMS",
+ "name": "AMS Onboarding",
+ "owner": "Administrator",
+ "steps": [
+  {
+   "is_optional": 0,
+   "step": "Create Annual Audit Plan"
+  },
+  {
+   "is_optional": 0,
+   "step": "Prepare Audit Plan"
+  },
+  {
+   "is_optional": 0,
+   "step": "Execute Audit"
+  },
+  {
+   "is_optional": 0,
+   "step": "Conduct Risk Assessment"
+  },
+  {
+   "is_optional": 0,
+   "step": "Prepare Audit Initial Report"
+  },
+  {
+   "is_optional": 0,
+   "step": "Complete Audit Follow Up"
+  }
+ ],
+ "title": "Get to Know AMS"
+}

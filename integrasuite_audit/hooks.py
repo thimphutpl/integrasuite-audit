@@ -18,9 +18,11 @@ add_to_apps_screen = [
 		"title": "AMS",
 		"route": "/desk/ams/ams-home",
 		#"has_permission": "integrasuite_audit.api.permission.has_app_permission",
+        
 	}
-]
 
+]
+#app_include_js = "/assets/integrasuite_audit/js/ams_onboarding_icons.js",
 # The dock, the rail down the left of the desk, is a document rather than a hook. Author it in
 # Manage Dock on a developer-mode site and press Export to App, and it is written to
 # `integrasuite_audit/dock/integrasuite_audit/integrasuite_audit.json` for git to carry. An app that ships none has no
