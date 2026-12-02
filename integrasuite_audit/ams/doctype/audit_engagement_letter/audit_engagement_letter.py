@@ -9,9 +9,10 @@ from frappe.model.document import Document
 from frappe import _
 
 class AuditEngagementLetter(Document):
-	def validate(self):
-		validate_workflow_states(self)
-		notify_workflow_states(self)
+	# def validate(self):
+	# 	return
+		# validate_workflow_states(self)
+		# notify_workflow_states(self)
    
 	def on_submit(self):
 		self.update_engagement_letter_no()

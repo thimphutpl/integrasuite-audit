@@ -9,7 +9,7 @@ from frappe import _
 from frappe.utils import flt,nowdate
 from frappe.model.mapper import get_mapped_doc
 from frappe.model.document import Document
-#from erpnext.custom_utils import sendmail
+from integrasuite_fleet.custom_utils import sendmail
 
 class FollowUp(Document):		
 	def on_submit(self):
@@ -146,7 +146,7 @@ class FollowUp(Document):
 			
 			if data:
 				sendmail(recipent,subject,msg)
-
+	@frappe.whitelist()
 	def get_observations(self):
 		data = frappe.db.sql("""
 			SELECT 
@@ -173,7 +173,7 @@ class FollowUp(Document):
 			row = self.append('audit_observations',{})
 			row.update(d)
 
-
+	@frappe.whitelist()
 	def get_direct_accountability(self):
 		old_doc = frappe.get_doc("Execute Audit", self.execute_audit_no)
 		self.set('direct_accountability', [])

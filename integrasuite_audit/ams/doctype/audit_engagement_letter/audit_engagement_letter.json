@@ -1,4 +1,5 @@
 {
+ "actions": [],
  "autoname": "AEL.MM.YYYY.####",
  "creation": "2022-07-12 11:03:23.549407",
  "doctype": "DocType",
@@ -25,7 +26,6 @@
   "section_break_15",
   "subject",
   "message",
-  "section_break_7",
   "section_break_14",
   "get_audit_team",
   "audit_team",
@@ -68,10 +68,6 @@
    "reqd": 1
   },
   {
-   "fieldname": "section_break_7",
-   "fieldtype": "Section Break"
-  },
-  {
    "default": "Head of Internal Audit Division",
    "fieldname": "from",
    "fieldtype": "Data",
@@ -102,15 +98,14 @@
   {
    "fieldname": "section_break_14",
    "fieldtype": "Section Break",
+   "hidden": 1,
    "label": "Audit Team"
   },
   {
    "fieldname": "audit_team",
    "fieldtype": "Table",
    "label": "Audit Team",
-   "options": "Audit Engagement Letter Item",
-   "read_only": 1,
-   "reqd": 1
+   "options": "Audit Engagement Letter Item"
   },
   {
    "fieldname": "section_break_11",
@@ -234,12 +229,10 @@
    "default": "Open",
    "fieldname": "status",
    "fieldtype": "Select",
-   "hidden": 1,
    "in_standard_filter": 1,
    "label": "Status",
    "no_copy": 1,
-   "options": "Open\nConfirmed\nRejected\nCancelled",
-   "read_only": 1
+   "options": "Open\nConfirmed\nRejected\nCancelled"
   },
   {
    "fieldname": "section_break_8",
@@ -253,14 +246,17 @@
   }
  ],
  "is_submittable": 1,
- "modified": "2022-12-16 09:40:02.680962",
+ "links": [],
+ "modified": "2026-12-01 16:03:45.504974",
  "modified_by": "Administrator",
  "module": "AMS",
  "name": "Audit Engagement Letter",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
    "cancel": 1,
+   "create": 1,
    "delete": 1,
    "email": 1,
    "export": 1,
@@ -268,6 +264,7 @@
    "read": 1,
    "report": 1,
    "role": "System Manager",
+   "select": 1,
    "share": 1,
    "submit": 1,
    "write": 1
@@ -293,6 +290,7 @@
    "read": 1,
    "report": 1,
    "role": "Auditor",
+   "select": 1,
    "share": 1,
    "submit": 1,
    "write": 1
@@ -310,7 +308,9 @@
    "write": 1
   }
  ],
+ "row_format": "Dynamic",
  "sort_field": "modified",
  "sort_order": "DESC",
+ "states": [],
  "track_changes": 1
 }

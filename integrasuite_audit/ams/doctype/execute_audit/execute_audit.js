@@ -25,7 +25,7 @@ frappe.ui.form.on('Execute Audit', {
 	if (frm.doc.docstatus == 1 && frm.doc.status == 'Exit Meeting' && frappe.session.user == frm.doc.owner){
 			frm.add_custom_button(__('Create Initial Report'), ()=>{
 				frappe.model.open_mapped_doc({
-					method: "erpnext.ams.doctype.execute_audit.execute_audit.create_initial_report",	
+					method: "integrasuite_audit.ams.doctype.execute_audit.execute_audit.create_initial_report",	
 					frm: frm
 				});
 			}).addClass("btn-primary custom-create custom-create-css");

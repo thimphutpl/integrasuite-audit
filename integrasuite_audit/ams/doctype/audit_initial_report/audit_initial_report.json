@@ -1,4 +1,5 @@
 {
+ "actions": [],
  "autoname": "AIR.MM.YYYY.####",
  "creation": "2022-08-17 11:36:29.872488",
  "doctype": "DocType",
@@ -311,19 +312,19 @@
    "default": "Open",
    "fieldname": "status",
    "fieldtype": "Select",
-   "hidden": 1,
    "in_standard_filter": 1,
    "label": "Status",
    "no_copy": 1,
-   "options": "Open\nApproved\nRejected\nCancelled",
-   "read_only": 1
+   "options": "Open\nApproved\nRejected\nCancelled"
   }
  ],
  "is_submittable": 1,
- "modified": "2022-11-17 12:30:06.513402",
+ "links": [],
+ "modified": "2026-12-01 16:55:32.192832",
  "modified_by": "Administrator",
  "module": "AMS",
  "name": "Audit Initial Report",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
@@ -373,7 +374,9 @@
    "write": 1
   }
  ],
+ "row_format": "Dynamic",
  "sort_field": "modified",
  "sort_order": "DESC",
+ "states": [],
  "track_changes": 1
 }

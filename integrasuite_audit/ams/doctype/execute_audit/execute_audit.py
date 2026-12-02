@@ -12,11 +12,11 @@ from frappe.model.document import Document
 #from erpnext.custom_workflow import validate_workflow_states, notify_workflow_states
 
 class ExecuteAudit(Document):
-	def validate(self):
-		if self.workflow_state == 'Assigned':
-			self.validate_accountability_assigner()
-		validate_workflow_states(self)
-		notify_workflow_states(self)
+	# def validate(self):
+	# 	if self.workflow_state == 'Assigned':
+	# 		self.validate_accountability_assigner()
+	# 	# validate_workflow_states(self)
+	# 	# notify_workflow_states(self)
 
 	def on_submit(self):
 		self.update_status()
@@ -43,7 +43,7 @@ class ExecuteAudit(Document):
 			for cl in execute_audit.get("audit_checklist"):
 				if cl.nature_of_irregularity in ('Observation','Unresolved','Un-Reconciled'):
 					cl.db_set("status", 'Open')
-   
+	@frappe.whitelist()
 	def get_audit_team(self):
 		data = frappe.db.sql("""
 			SELECT 
@@ -66,7 +66,7 @@ class ExecuteAudit(Document):
 		for d in data:
 			row = self.append('audit_team',{})
 			row.update(d)
-
+	@frappe.whitelist()
 	def get_checklist(self):
 		data = frappe.db.sql("""
 			SELECT 

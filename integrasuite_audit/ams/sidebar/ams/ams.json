@@ -1,6 +1,6 @@
 {
  "app": "integrasuite_audit",
- "creation": "2026-10-29 15:19:11.282135",
+ "creation": "2026-11-27 16:54:42.006916",
  "docstatus": 0,
  "doctype": "Sidebar",
  "header_icon": "hammer",
@@ -403,7 +403,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-10-29 16:31:55.448977",
+ "modified": "2026-11-27 23:28:25.872365",
  "modified_by": "Administrator",
  "module": "AMS",
  "name": "AMS",

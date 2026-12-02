@@ -15,20 +15,20 @@ frappe.ui.form.on('Follow Up', {
 		if (frm.doc.docstatus == 1 && frm.doc.cflg_follow_up == 0 && frm.doc.owner == frappe.session.user) {
 			frm.add_custom_button(__('Close Follow Up'), ()=>{
 				frappe.model.open_mapped_doc({
-					method: "erpnext.ams.doctype.follow_up.follow_up.create_close_follow_up",	
+					method: "integrasuite_audit.ams.doctype.follow_up.follow_up.create_close_follow_up",	
 					frm: cur_frm
 				});
 			}).addClass("btn-primary custom-create custom-create-css");
 		}
 	},
 	onload: function(frm) {		
-		frm.set_query('follow_up_by', ()=> {
-			return {
-				'filters': {
-					branch:'Internal Audit',
-				}
-			};
-		});
+		// frm.set_query('follow_up_by', ()=> {
+		// 	return {
+		// 		'filters': {
+		// 			branch:'Internal Audit',
+		// 		}
+		// 	};
+		// });
 	
 		frm.set_query('execute_audit_no', ()=> {
 			return {
